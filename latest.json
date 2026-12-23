@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "notes": "First public version: hair cards, combing, painting, 15 ready hairstyles and export to game engines.",
+  "pub_date": "2026-12-22T20:55:15Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYVRzZWtwYzlPbmVoWmtzYnZ0NGdvMmlTckJCM0NsVHY2WG9kVEY2VWVNaTRUMFIrTHdVbDJhdFNRRkZHSms5U3BZU2MrRThrSTJGRmt4MDlxcHdWSXVqeG9CaERMUVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcyODMyCWZpbGU6U3RyYW5kZm9sZF8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKQWMzQ0NCUXBlM0hXS1AyeVpEd3hUQXJUcnpKYkwwTE95QXdYR3k2S0M1QVlUb04rUDhpYTdOZXBFK0VtaDNlMGxtUVYxanJOb1hPa3RJcEplaFNLRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/Crimyan/strandfold/main/pobierz/Strandfold_0.2.0_x64-setup.exe"
+    }
+  }
+}
