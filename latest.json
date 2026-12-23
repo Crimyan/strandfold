@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "First public version: hair cards, combing, painting, 15 ready hairstyles and export to game engines.",
-  "pub_date": "2026-12-22T20:55:15Z",
+  "version": "0.3.0",
+  "notes": "Fur for animals, body hair for full characters, parts with their own budgets, and a view that adapts to heavy models.",
+  "pub_date": "2026-12-23T17:05:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYVRzZWtwYzlPbmVoWmtzYnZ0NGdvMmlTckJCM0NsVHY2WG9kVEY2VWVNaTRUMFIrTHdVbDJhdFNRRkZHSms5U3BZU2MrRThrSTJGRmt4MDlxcHdWSXVqeG9CaERMUVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcyODMyCWZpbGU6U3RyYW5kZm9sZF8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKQWMzQ0NCUXBlM0hXS1AyeVpEd3hUQXJUcnpKYkwwTE95QXdYR3k2S0M1QVlUb04rUDhpYTdOZXBFK0VtaDNlMGxtUVYxanJOb1hPa3RJcEplaFNLRGc9PQo=",
-      "url": "https://raw.githubusercontent.com/Crimyan/strandfold/main/pobierz/Strandfold_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYVRzZWtwYzlPbmRwT3kzTi83STVFUlhZUzljTnpUWDh5OWQ4MFhIYzY2dEJCR3E1WURTZUkvNDJEUm1zMnl3cDdnSmNOaDFVNy8rYzVQU21sNzkxbWkwbWNKVGFOa2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ1NDg0CWZpbGU6U3RyYW5kZm9sZF8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKVkVUN1BtTlVaN1ZqcEFYcW9paXg1aTY1TEdqejk2dGYrMHA0K3hHMnhsMmJSOVFLMjBQUTA5aEhvZ25TSzdyUlR1L3pYWWtzUUErc1pyR1VCblBjQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/Crimyan/strandfold/main/pobierz/Strandfold_0.3.0_x64-setup.exe"
     }
   }
 }
